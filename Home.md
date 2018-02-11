@@ -12,4 +12,11 @@
 
 ### `Описание личного кабинета, возможности и внутренние настройки.`
 
-<a href="http://piccy.info/view3/12054484/465bbac0141af11d278c2ce1eaa361bc/1200/" target="_blank"><img src="http://i.piccy.info/i9/f91e1ee8ef539cffb3449e1590026c4a/1518392226/42749/1220930/LK_800.jpg" alt="Piccy.info - Free Image Hosting" border="0" /></a><a href="http://i.piccy.info/a3c/2018-02-11-23-37/i9-12054484/800x500-r" target="_blank"><img src="http://i.piccy.info/a3/2018-02-11-23-37/i9-12054484/800x500-r/i.gif" alt="" border="0" /></a>
+<a href="http://piccy.info/view3/12054484/465bbac0141af11d278c2ce1eaa361bc/1200/" target="_blank"><img src="http://i.piccy.info/i9/f91e1ee8ef539cffb3449e1590026c4a/1518392226/42749/1220930/LK_800.jpg" alt="Piccy.info - Free Image Hosting" border="0" /></a><a href="http://i.piccy.info/a3c/2018-02-11-23-44/i9-12054484/800x500-r" target="_blank"><img src="http://i.piccy.info/a3/2018-02-11-23-44/i9-12054484/800x500-r/i.gif" alt="" border="0" /></a>
+
+
+### `Подключение торговой платформы к Вашему брокеру.`
+
+На данном этапе, платформа имеет подключение к 5-ти TOP криптоброкерам : Binance, Bitfinex, Polonex, Gdax, Bittrex.
+
+<a href="http://pixs.ru/showimage/LKpng_7465723_29340734.jpg"><img src="http://i12.pixs.ru/storage/7/3/4/LKpng_7465723_29340734.jpg" border="0" alt="Image Hosted by PiXS.ru" /></a><a href="http://pixs.ru/showimage/broker1png_1277651_29340740.jpg"><img src="http://i12.pixs.ru/storage/7/4/0/broker1png_1277651_29340740.jpg" border="0" alt="Image Hosted by PiXS.ru" /></a>
