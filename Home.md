@@ -1,3 +1,7 @@
+<a href="http://piccy.info/view3/12054371/2d4f529bcfd31348b09b1544ed6bfaa7/" target="_blank"><img src="http://i.piccy.info/i9/c891e8f1dcaab46bd2bf8800b0e7ada4/1518386207/9880/1220930/WZkItHKQbxQ_500.jpg" alt="Piccy.info - Free Image Hosting" border="0" /></a><a href="http://i.piccy.info/a3c/2018-02-11-21-56/i9-12054371/500x289-r" target="_blank"><img src="http://i.piccy.info/a3/2018-02-11-21-56/i9-12054371/500x289-r/i.gif" alt="" border="0" /></a>
+
+
+
 Описание торговых стратегий, принципов их работы и доступных настроек.
 
 * [Стратегия Buy-Sell](https://github.com/Smart-Bot-Platform/strategies/wiki/%D0%A1%D1%82%D1%80%D0%B0%D1%82%D0%B5%D0%B3%D0%B8%D1%8F-Buy-Sell)
