@@ -12,4 +12,4 @@
 
 ### `Описание личного кабинета, возможности и внутренние настройки.`
 
-<a href="http://piccy.info/view3/12054481/e87fb7dba68410ac9eac6e4c86499b16/1200/" target="_blank"><img src="http://i.piccy.info/i9/d6896e01e4a5f3ce816e4615d20644af/1518392050/40277/1220930/LK_800.jpg" alt="Piccy.info - Free Image Hosting" border="0" /></a><a href="http://i.piccy.info/a3c/2018-02-11-23-34/i9-12054481/800x500-r" target="_blank"><img src="http://i.piccy.info/a3/2018-02-11-23-34/i9-12054481/800x500-r/i.gif" alt="" border="0" /></a>
+<a href="http://piccy.info/view3/12054484/465bbac0141af11d278c2ce1eaa361bc/1200/" target="_blank"><img src="http://i.piccy.info/i9/f91e1ee8ef539cffb3449e1590026c4a/1518392226/42749/1220930/LK_800.jpg" alt="Piccy.info - Free Image Hosting" border="0" /></a><a href="http://i.piccy.info/a3c/2018-02-11-23-37/i9-12054484/800x500-r" target="_blank"><img src="http://i.piccy.info/a3/2018-02-11-23-37/i9-12054484/800x500-r/i.gif" alt="" border="0" /></a>
