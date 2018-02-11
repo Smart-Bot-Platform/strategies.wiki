@@ -19,4 +19,4 @@
 
 На данном этапе, платформа имеет подключение к 5-ти TOP криптоброкерам : Binance, Bitfinex, Polonex, Gdax, Bittrex.
 
-<a href="http://pixs.ru/showimage/LKpng_7465723_29340734.jpg"><img src="http://i12.pixs.ru/storage/7/3/4/LKpng_7465723_29340734.jpg" border="0" alt="Image Hosted by PiXS.ru" /></a><a href="http://pixs.ru/showimage/broker1png_1277651_29340740.jpg"><img src="http://i12.pixs.ru/storage/7/4/0/broker1png_1277651_29340740.jpg" border="0" alt="Image Hosted by PiXS.ru" /></a>
+<a href="http://pixs.ru/showimage/LKpng_7465723_29340734.jpg"><img src="http://i12.pixs.ru/storage/7/3/4/LKpng_7465723_29340734.jpg" border="0" alt="Image Hosted by PiXS.ru" /></a><a href="http://pixs.ru/showimage/broker1png_3863377_29340749.jpg"><img src="http://i12.pixs.ru/storage/7/4/9/broker1png_3863377_29340749.jpg" border="0" alt="Image Hosted by PiXS.ru" /></a>
