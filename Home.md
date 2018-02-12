@@ -10,7 +10,7 @@
 * [Стратегия Smart Steps Sell](https://github.com/Smart-Bot-Platform/strategies/wiki/%D0%A1%D1%82%D1%80%D0%B0%D1%82%D0%B5%D0%B3%D0%B8%D1%8F-Smart-Steps-Sell)
 * [Стратегия Smart Bank](https://github.com/Smart-Bot-Platform/strategies/wiki/%D0%A1%D1%82%D1%80%D0%B0%D1%82%D0%B5%D0%B3%D0%B8%D1%8F-Smart-Bank)
 
-### `Описание личного кабинета, возможности и внутренние настройки.`
+### `Описание личного кабинета, возможности платформы и внутренние настройки.`
 
 <a href="http://piccy.info/view3/12054484/465bbac0141af11d278c2ce1eaa361bc/1200/" target="_blank"><img src="http://i.piccy.info/i9/f91e1ee8ef539cffb3449e1590026c4a/1518392226/42749/1220930/LK_800.jpg" alt="Piccy.info - Free Image Hosting" border="0" /></a><a href="http://i.piccy.info/a3c/2018-02-11-23-44/i9-12054484/800x500-r" target="_blank"><img src="http://i.piccy.info/a3/2018-02-11-23-44/i9-12054484/800x500-r/i.gif" alt="" border="0" /></a>
 
@@ -32,3 +32,11 @@
 После обновления информации в Блоке **`BALANCES`** ваш брокер подключен! 
 
 <a href="http://piccy.info/view3/12054500/65030ed615224604a981d85b4953a1ff/1200/" target="_blank"><img src="http://i.piccy.info/i9/39c3e3e7db300ad1cacc17cbd27dda23/1518392836/38389/1220930/broker_1_800.jpg" alt="Piccy.info - Free Image Hosting" border="0" /></a><a href="http://i.piccy.info/a3c/2018-02-12-00-01/i9-12054500/800x500-r" target="_blank"><img src="http://i.piccy.info/a3/2018-02-12-00-01/i9-12054500/800x500-r/i.gif" alt="" border="0" /></a>
+
+### `Выбор и оплата тарифного плана внутри личного кабинета. Срок активированного тарифного плана.`
+
+<a href="http://piccy.info/view3/12054529/2bb267cc5e7a06ce388de89a5e60014b/1200/" target="_blank"><img src="http://i.piccy.info/i9/e482658a10f8971cbd2dca7a700d9236/1518394746/37514/1220930/payment_800.jpg" alt="Piccy.info - Free Image Hosting" border="0" /></a><a href="http://i.piccy.info/a3c/2018-02-12-00-19/i9-12054529/800x500-r" target="_blank"><img src="http://i.piccy.info/a3/2018-02-12-00-19/i9-12054529/800x500-r/i.gif" alt="" border="0" /></a>
+
+### `Партнерская программа.`
+
+<a href="http://piccy.info/view3/12054531/e39ccdb9e87cd0934f2af092bbaa59ff/1200/" target="_blank"><img src="http://i.piccy.info/i9/5ef99df514390e82a87716914e936929/1518394930/44199/1220930/partnerka_800.jpg" alt="Piccy.info - Free Image Hosting" border="0" /></a><a href="http://i.piccy.info/a3c/2018-02-12-00-22/i9-12054531/800x500-r" target="_blank"><img src="http://i.piccy.info/a3/2018-02-12-00-22/i9-12054531/800x500-r/i.gif" alt="" border="0" /></a>
