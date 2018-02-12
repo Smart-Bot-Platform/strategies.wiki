@@ -17,6 +17,18 @@
 
 ### `Подключение торговой платформы к Вашему брокеру.`
 
-На данном этапе, платформа имеет подключение к 5-ти TOP криптоброкерам : Binance, Bitfinex, Polonex, Gdax, Bittrex.
+На данном этапе, платформа имеет подключение к TOP 5 криптоброкерам : Binance, Bitfinex, Polonex, Gdax, Bittrex.
 
-<a href="http://pixs.ru/showimage/LKpng_7465723_29340734.jpg"><img src="http://i12.pixs.ru/storage/7/3/4/LKpng_7465723_29340734.jpg" border="0" alt="Image Hosted by PiXS.ru" /></a><a href="http://pixs.ru/showimage/broker1png_3863377_29340749.jpg"><img src="http://i12.pixs.ru/storage/7/4/9/broker1png_3863377_29340749.jpg" border="0" alt="Image Hosted by PiXS.ru" /></a>
+<a href="http://piccy.info/view3/12054488/8c3210562944e661c26c3f6b9a8a71df/1200/" target="_blank"><img src="http://i.piccy.info/i9/e3ce03edc9e8e7ae69fd1e0242aca242/1518392455/37708/1220930/broker_800.jpg" alt="Piccy.info - Free Image Hosting" border="0" /></a><a href="http://i.piccy.info/a3c/2018-02-11-23-59/i9-12054488/800x500-r" target="_blank"><img src="http://i.piccy.info/a3/2018-02-11-23-59/i9-12054488/800x500-r/i.gif" alt="" border="0" /></a>
+
+### `Подключение к Вашему брокеру при помощи API KEY.`
+
+параметр **`SELECT BROKER`** - выберите своего брокера из выпадающего списка.
+
+параметр **`API KEY`**  - впишите свой API ключ полученный у брокера 
+
+параметр **`SECRET KEY`**  - впишите свой Секретный ключ и нажмите кнопку **`SAVE`**
+
+После обновления информации в Блоке **`BALANCES`** ваш брокер подключен! 
+
+<a href="http://piccy.info/view3/12054500/65030ed615224604a981d85b4953a1ff/1200/" target="_blank"><img src="http://i.piccy.info/i9/39c3e3e7db300ad1cacc17cbd27dda23/1518392836/38389/1220930/broker_1_800.jpg" alt="Piccy.info - Free Image Hosting" border="0" /></a><a href="http://i.piccy.info/a3c/2018-02-12-00-01/i9-12054500/800x500-r" target="_blank"><img src="http://i.piccy.info/a3/2018-02-12-00-01/i9-12054500/800x500-r/i.gif" alt="" border="0" /></a>
