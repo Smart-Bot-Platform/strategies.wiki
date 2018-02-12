@@ -60,3 +60,12 @@
 
 <a href="http://piccy.info/view3/12054532/8e70d3c2654a31e3c88da1057823a5d0/1200/" target="_blank"><img src="http://i.piccy.info/i9/92355e50da5e520adfcb3086995f0b24/1518395526/35921/1220930/vyvod_800.jpg" alt="Piccy.info - Free Image Hosting" border="0" /></a><a href="http://i.piccy.info/a3c/2018-02-12-00-32/i9-12054532/800x500-r" target="_blank"><img src="http://i.piccy.info/a3/2018-02-12-00-32/i9-12054532/800x500-r/i.gif" alt="" border="0" /></a>
 
+### `SECURITY. Возможность замены email, пароль и подключение 2FA` 
+
+<a href="http://piccy.info/view3/12054533/4a8def7a6951c0fee023284bdd71b82f/1200/" target="_blank"><img src="http://i.piccy.info/i9/41078a14349cc247c8058240c0d8af77/1518396212/37854/1220930/okhrana_800.jpg" alt="Piccy.info - Free Image Hosting" border="0" /></a><a href="http://i.piccy.info/a3c/2018-02-12-00-43/i9-12054533/800x500-r" target="_blank"><img src="http://i.piccy.info/a3/2018-02-12-00-43/i9-12054533/800x500-r/i.gif" alt="" border="0" /></a>
+
+### `Выбор языка.` 
+
+На данном этапе мы имеем  возможность перевода платформы только на два языка - Русский и Английский. В дальнейшем имеем планы  добавить еще несколько языков перевода платформы для удобства наших клиентов из других стран, таких как Немецкий, Испанский и Китайский. 
+
+<a href="http://piccy.info/view3/12054534/fb3f3729a1ed67ef29b7883c31e916c9/1200/" target="_blank"><img src="http://i.piccy.info/i9/796a542ffed35b3f21f0e1cdc9d331b1/1518396610/43537/1220930/iazyky_800.jpg" alt="Piccy.info - Free Image Hosting" border="0" /></a><a href="http://i.piccy.info/a3c/2018-02-12-00-50/i9-12054534/800x500-r" target="_blank"><img src="http://i.piccy.info/a3/2018-02-12-00-50/i9-12054534/800x500-r/i.gif" alt="" border="0" /></a>
