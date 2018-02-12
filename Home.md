@@ -56,7 +56,7 @@
 
 параметр **`WALLET ADDRESS`** - введите свой действующий адрес монеты. 
 
-Нажмите кнопку **`WITHDRAW`** . Ваши средства поступят в течении суток, все платежи обрабатываются в ручную. 
+Нажмите кнопку **`WITHDRAW`** . Средства поступят в течении суток, все платежи обрабатываются в ручную. 
 
 <a href="http://piccy.info/view3/12054532/8e70d3c2654a31e3c88da1057823a5d0/1200/" target="_blank"><img src="http://i.piccy.info/i9/92355e50da5e520adfcb3086995f0b24/1518395526/35921/1220930/vyvod_800.jpg" alt="Piccy.info - Free Image Hosting" border="0" /></a><a href="http://i.piccy.info/a3c/2018-02-12-00-32/i9-12054532/800x500-r" target="_blank"><img src="http://i.piccy.info/a3/2018-02-12-00-32/i9-12054532/800x500-r/i.gif" alt="" border="0" /></a>
 
