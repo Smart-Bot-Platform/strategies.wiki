@@ -3,3 +3,6 @@
 
 
 <a href="http://piccy.info/view3/12174879/3a9f44544a712a573bdfcc2433b82b6a/1200/" target="_blank"><img src="http://i.piccy.info/i9/0750792dd8bf26330278cb5577245261/1521641141/36399/1220930/monkey_800.jpg" alt="Piccy.info - Free Image Hosting" border="0" /></a><a href="http://i.piccy.info/a3c/2018-03-21-14-05/i9-12174879/800x500-r" target="_blank"><img src="http://i.piccy.info/a3/2018-03-21-14-05/i9-12174879/800x500-r/i.gif" alt="" border="0" /></a>
+
+
+100% прибыльная торговая стратегия* (при правильных настройках и умеренных рисках)
