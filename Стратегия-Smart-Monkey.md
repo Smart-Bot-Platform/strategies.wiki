@@ -56,3 +56,6 @@
 <a href="http://piccy.info/view3/12175156/bf0816243ff55b0af2d81a0dc5281456/" target="_blank"><img src="http://i.piccy.info/i9/b49134bea77d6dd75e0a131d8ecc68c5/1521646164/7617/1220930/16.png" alt="Piccy.info - Free Image Hosting" border="0" /></a><a href="http://i.piccy.info/a3c/2018-03-21-15-29/i9-12175156/497x162-r" target="_blank"><img src="http://i.piccy.info/a3/2018-03-21-15-29/i9-12175156/497x162-r/i.gif" alt="" border="0" /></a>
 
 Нажмите **`CREATE`** , подтвердите запуск и наслаждайтесь работой робота.
+
+Для полного понимания работы стратегии, рекомендуем посмотреть видео на нашем канале.
+Ссылка- 
